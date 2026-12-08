@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Students Info </title>
+    <link rel="stylesheet" href="student.css">
+</head>
+<body>
+    <div class="studentHeader">
+        <button class="SHB SHB1">Student Info</button>
+        <button class="SHB SHB2">Add New Student</button>
+        <button class="SHB SHB3">Edit info</button>
+        
+    </div>
+    <div class="studentInfoContainer">
+        <div class="FirstBox">         <!--First Box for "Student Info Button"-->
+            <div class="FirstBoxDiv1">   <!--Buttons to find the Students data-->
+                <input class="inputID" type="number" placeholder="ID" min="1">
+                <button class="FirstBoxDiv1Buttons FirstBoxSubmitBtn">Submit</button>
+                <button class="FirstBoxDiv1Buttons ShowFullList">Show Full List</button>
+                <select class="majorFilter">
+                    <option>All</option>
+                    <option>Computer Science</option>
+                    <option>Electrical Engineering</option>
+                    <option>Biology</option>
+                    <option>Psychology</option>
+                    <option>History</option>
+                    <option>English Literature</option>
+                    <option>Physics</option>
+                    <option>Chemistry</option>
+                    <option>Sociology</option>
+                    <option>Art History</option>
+                </select>
+            </div>
+            <div class="FirstBoxDiv2">  <!--Box to show student Info-->
+            </div>
+            <div class="FirstBoxDiv3"></div>
+            <div class="FirstBoxDiv4"></div>
+        </div>
+        <div class="SecondBox"> <!--Second Box for "Add New Student Button"-->
+            <p class="SecondBoxHeading">Fill this Form to Register</p>
+            <form>
+                <label for="StudentIDInput ">Student id: </label>
+                <br>
+                <input type="number" disabled value="11" class="StudentIDInput InputAll formIdInput">
+                <br>
+                <label for="StudentInputName" text-right>Student Name: </label>
+                <br>
+                <input type="text" class="StudentInputName InputAll formNameInput" placeholder="your name">
+                <br>
+                <label for="StudentInputMajors">Select Majors: </label>
+                <br>
+                <select Class="StudentInputMajors InputAll formMajorInput">
+                    <option>Computer Science</option>
+                    <option>Mathmatics</option>
+                    <option>Biology</option>
+                    <option>Physics</option>
+                    <option>Chemistry</option>
+                    <option>Economy</option>
+                    <option>History</option>
+                    <option>English</option>
+                    <option>Psychology</option>
+                    <option>Engineering</option>
+                </select>
+                <br>
+                <label for="StudentInputEnrollmentYear">Enrollment Year: </label>
+                <br>
+                <select class="StudentInputEnrollmentYear InputAll formYearInput">
+                    <option>2025</option>
+                    <option>2024</option>
+                    <option>2023</option>
+                    <option>2022</option>
+                    <option>2021</option>
+                </select>
+                <br>
+                <label for="StudentInputEmail" >Email Address: </label>
+                <br>
+                <input  type="email" class="StudentInputEmail InputAll formEmailInput" placeholder="your email">
+                <br>
+                <label for="StudentInputAge">Student Age: </label>
+                <br>
+                <input type="number" class="StudentInputAge InputAll formAgeInput" value="20">
+                <br>
+                <button type="button" class="StudentInputSubmitBtn InputAll formSubmitBtn">Submit</button>
+            </form>
+        </div>
+        <div Class="ThirdBox"> <!-- Third Box for Edit Info -->
+            <div class="ThirdBoxDiv1">
+                <input type="number" min="1" class="ThirdBoxDiv1Input">
+                <button type="button" class="ThirdBoxDiv1SubmitBtn">Submit</button>
+            </div>
+            <div class="thirdBoxSecondDiv">
+                <h1 style="margin:0;">Student Original Data</h1>
+            <div class="ThirdBoxDiv2"></div>
+            <button class="deleteStudentDataButton">delete</button>
+            </div>
+        
+            <div class="ThirdBoxDiv3">
+                <h2 class="ThirdBoxDiv3Heading">Fill this Form to Edit Info</h2>
+                 <form>
+                <label for="ThirdBoxIDInput formIdInput" >Student id: </label>
+                <br>
+                <input type="number" disabled  class="ThirdBoxIDInput InputAll">
+                <br>
+                <label for="ThirdBoxInputName" text-right>Student Name: </label>
+                <br>
+                <input type="text" class="ThirdBoxInputName InputAll formNameInput" placeholder="your name">
+                <br>
+                <label for="ThirdBoxInputMajors">Select Majors: </label>
+                <br>
+                <select Class="ThirdBoxInputMajors InputAll formMajorInput">
+                    <option>Computer Science</option>
+                    <option>Mathmatics</option>
+                    <option>Biology</option>
+                    <option>Physics</option>
+                    <option>Chemistry</option>
+                    <option>Economy</option>
+                    <option>History</option>
+                    <option>English</option>
+                    <option>Psychology</option>
+                    <option>Engineering</option>
+                </select>
+                <br>
+                <label for="ThirdBoxEnrollmentYear">Enrollment Year: </label>
+                <br>
+                <select class="ThirdBoxEnrollmentYear InputAll formYearInput">
+                    <option>2025</option>
+                    <option>2024</option>
+                    <option>2023</option>
+                    <option>2022</option>
+                    <option>2021</option>
+                </select>
+                <br>
+                <label for="ThirdBoxInputEmail formEmailInput" >Email Address: </label>
+                <br>
+                <input  type="email" class="ThirdBoxInputEmail InputAll" placeholder="your email">
+                <br>
+                <label for="ThirdBoxInputAge">Student Age: </label>
+                <br>
+                <input type="number" class="ThirdBoxInputAge InputAll formAgeInput" value="20">
+                <br>
+                <button type="button" class="ThirdBoxInputSubmitBtn InputAll formSubmitBtn">Submit</button>
+            </form>
+            </div>
+        </div>
+    </div>
+    <div class="firstPopUp">
+        <p>New Student Added </p>
+    </div>
+    <div class="secondPopUp">
+        <p>Student Info Edited </p>
+    </div>
+    <script src="student.js"></script>
+</body>
+</html>
